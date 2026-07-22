@@ -1,0 +1,78 @@
+.about {
+  padding: 100px 0 90px;
+  background: var(--cream);
+}
+
+.about__header {
+  max-width: 720px;
+  margin: 0 auto 56px;
+  text-align: center;
+}
+
+.about__eyebrow {
+  background: var(--pink-light);
+  color: var(--pink);
+}
+
+.about__title {
+  font-size: 2.4rem;
+  color: var(--navy);
+  margin-bottom: 18px;
+}
+
+.about__lead {
+  font-size: 1.1rem;
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.about__card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 30px 24px;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s ease;
+}
+
+.about__card:hover {
+  transform: translateY(-6px);
+}
+
+.about__card-icon {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+}
+
+.about__card-title {
+  font-size: 1.15rem;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.about__card-text {
+  color: var(--text-soft);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .about__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__title {
+    font-size: 1.9rem;
+  }
+}

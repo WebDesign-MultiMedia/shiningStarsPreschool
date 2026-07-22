@@ -1,0 +1,142 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--white);
+}
+
+.navbar__top {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.navbar__top-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.navbar__top-item--hide-mobile {
+  opacity: 0.85;
+}
+
+.navbar__main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  transition: padding 0.2s ease;
+}
+
+.navbar--scrolled .navbar__main {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  box-shadow: var(--shadow-soft);
+}
+
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar__logo-mark {
+  font-size: 2.2rem;
+}
+
+.navbar__brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.navbar__brand-name {
+  font-family: 'Baloo 2', cursive;
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: var(--navy);
+}
+
+.navbar__brand-sub {
+  font-family: 'Baloo 2', cursive;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--pink);
+}
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.navbar__links a {
+  transition: color 0.15s ease;
+}
+
+.navbar__links a:hover {
+  color: var(--pink);
+}
+
+.navbar__cta {
+  padding: 10px 22px;
+  font-size: 0.9rem;
+}
+
+.navbar__toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px;
+}
+
+.navbar__toggle span {
+  width: 26px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--navy);
+}
+
+@media (max-width: 900px) {
+  .navbar__top-inner {
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+  .navbar__links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 24px 26px;
+    gap: 18px;
+    box-shadow: var(--shadow-soft);
+    display: none;
+  }
+
+  .navbar__links--open {
+    display: flex;
+  }
+
+  .navbar__cta {
+    align-self: stretch;
+    text-align: center;
+  }
+
+  .navbar__toggle {
+    display: flex;
+  }
+}
